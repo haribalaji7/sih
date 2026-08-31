@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sif-dark: #1C1E22;
+  --color-sif-bg: #F5F4F1;
+  --color-sif-orange: #E85D25;
+  --color-sif-border: #D8D6D0;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}

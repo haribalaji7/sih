@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --charcoal: #1C1E22;
+  --off-white: #F5F4F1;
+  --safety-orange: #E85D25;
+  --border-color: #D8D6D0;
+  --text-primary: #1C1E22;
+  --text-secondary: #5a5d63;
+  
+  --font-ui: 'Inter', sans-serif;
+  --font-data: 'IBM Plex Mono', monospace;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-ui);
+  background-color: var(--off-white);
+  color: var(--text-primary);
+}
+
+.panel {
+  border: 1px solid var(--border-color);
+  background: #ffffff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0 0 1rem 0;
+  font-weight: 600;
+  color: var(--charcoal);
+}
+
+.data-text {
+  font-family: var(--font-data);
+}
+
+.sif-alert {
+  color: var(--safety-orange);
+  font-weight: 600;
+}

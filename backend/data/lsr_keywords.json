@@ -1,0 +1,64 @@
+{
+  "_comment": "IOGP Life-Saving Rules keyword trigger sets. Each rule has hazard, barrier_failure, and consequence phrase lists.",
+  "rules": {
+    "Energy Isolation": {
+      "id": "LSR-EI",
+      "color": "#f59e0b",
+      "hazard": ["loto", "lockout", "tagout", "isolation", "de-energize", "energized", "live wire", "electrical", "hydraulic pressure", "pneumatic", "stored energy", "bijuli", "valve open", "band kora nai", "isolation not done", "pressure high"],
+      "barrier_failure": ["permit not issued", "lockout not applied", "loto not followed", "no isolation", "bypass", "jumper", "override", "isolation not verified", "not isolated", "lock missing", "tag missing"],
+      "consequence": ["electrocution", "electric shock", "arc flash", "explosion", "sudden release", "blast", "dhamaaka", "burn", "fatality", "serious injury"]
+    },
+    "Hot Work": {
+      "id": "LSR-HW",
+      "color": "#ef4444",
+      "hazard": ["welding", "grinding", "cutting", "spark", "flame", "hot work", "open flame", "torch", "ignition", "flammable", "combustible", "gas", "hydrocarbon", "aag", "jalise", "garam", "heat source"],
+      "barrier_failure": ["no hot work permit", "permit expired", "gas test not done", "fire watch absent", "buddy nai", "standby nai", "no fire extinguisher", "area not cleared", "flammable material present", "ventilation inadequate"],
+      "consequence": ["fire", "explosion", "burn", "flash fire", "fatality", "serious burn", "dhamaaka", "aag laga"]
+    },
+    "Confined Space": {
+      "id": "LSR-CS",
+      "color": "#8b5cf6",
+      "hazard": ["confined space", "tank", "vessel", "sewer", "pit", "manhole", "tunnel", "duct", "oxygen deficient", "toxic atmosphere", "H2S", "hydrogen sulfide", "CO", "carbon monoxide", "asphyxiation", "gas accumulation"],
+      "barrier_failure": ["no entry permit", "atmosphere not tested", "gas detector nai", "standby absent", "no rescue equipment", "ventilation not provided", "buddy nai", "entrant alone", "no communication", "no retrieval line"],
+      "consequence": ["asphyxiation", "poisoning", "unconscious", "fatality", "collapse inside", "trapped", "rescue required"]
+    },
+    "Line of Fire": {
+      "id": "LSR-LOF",
+      "color": "#f97316",
+      "hazard": ["pressurized line", "dropped object", "overhead work", "rigging", "lifting", "swinging load", "projectile", "high pressure jet", "blowout", "spray", "pora", "dhakka", "dropped tool", "falling material"],
+      "barrier_failure": ["barricade absent", "no exclusion zone", "no hard barricade", "spotter absent", "tola without check", "load path not cleared", "no drop zone", "lifting plan absent", "tag line missing"],
+      "consequence": ["struck by", "crush", "fatality", "serious injury", "broken bone", "laceration", "death", "dhakka", "girna"]
+    },
+    "Working at Height": {
+      "id": "LSR-WAH",
+      "color": "#06b6d4",
+      "hazard": ["working at height", "scaffold", "ladder", "elevated platform", "roof", "tower", "mast", "unkh", "height above 2m", "height above 1.8m", "boom lift", "cherry picker", "harness required"],
+      "barrier_failure": ["harness nai", "harness not worn", "no fall arrest", "anchor point missing", "scaffold incomplete", "guardrail absent", "toe board missing", "ladder unsecured", "not tied off", "lanyard not clipped"],
+      "consequence": ["fall from height", "fatality", "serious injury", "fracture", "pora", "porile", "death"]
+    },
+    "Driving": {
+      "id": "LSR-DRV",
+      "color": "#10b981",
+      "hazard": ["driving", "vehicle", "mobile equipment", "forklift", "truck", "crane", "excavator", "reversing", "blind spot", "pedestrian zone", "gaari", "speed", "road condition", "fatigue driving"],
+      "barrier_failure": ["seatbelt not worn", "speed limit exceeded", "spotter absent", "pre-use check not done", "fatigue", "distracted", "phone use while driving", "no banksman", "blind reverse", "no exclusion zone for pedestrians"],
+      "consequence": ["collision", "pedestrian struck", "rollover", "fatality", "serious injury", "dhakka", "crush"]
+    },
+    "Bypassing Safety Systems": {
+      "id": "LSR-BSS",
+      "color": "#ec4899",
+      "hazard": ["safety system", "interlock", "trip", "alarm", "detector", "safety valve", "PSV", "relief valve", "shutdown system", "BPCS", "SIS", "bypass", "override", "defeated"],
+      "barrier_failure": ["alarm silenced", "interlock bypassed", "trip disabled", "detector isolated", "override applied", "system defeated", "safety disabled", "maintenance bypass not removed"],
+      "consequence": ["uncontrolled release", "explosion", "fire", "overpressure", "fatality", "dhamaaka"]
+    }
+  },
+  "sif_escalation_indicators": [
+    "fatality", "death", "life threatening", "amputation", "fracture", "hospitalized",
+    "unconscious", "serious injury", "LTI", "lost time", "multiple injuries",
+    "explosion", "fire", "blowout", "collapse", "struck by", "fall from height",
+    "electrocution", "asphyxiation", "crush", "trapped", "rescue required"
+  ],
+  "barrier_types": [
+    "permit", "isolation", "PPE", "gas detector", "fire watch", "standby person",
+    "harness", "barricade", "spotter", "inspection", "training", "procedure"
+  ]
+}
